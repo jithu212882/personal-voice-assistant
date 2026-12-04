@@ -1,4 +1,4 @@
-# Sree's Personal Schedule-Aware AI Voice Assistant
+#  Personal Schedule-Aware AI Voice Assistant
 
 A Python **FastAPI** backend for Sree's personal AI phone assistant, powered by **Sarvam AI** (STT, LLM, TTS) and schedule-aware webhook tools.
 
